@@ -1,0 +1,86 @@
+{
+  "Zhedrion": [
+    {
+      "strategist": "Loki, Luna, Rocket, Invisible Woman"
+    },
+    {
+      "duelist": "Iron Fist"
+    },
+    {
+      "Image": "ironFist.png"
+    },
+    {
+    "nickname": "One Trick Pony"
+    }
+  ],
+  "Fata": [
+    {
+      "duelist": "Punisher, Winter Soldier, Mister Fantastic, Storm, Hela"
+    },
+    {
+      "vanguard": "Groot, The Thing"
+    },
+    {
+      "Image": "punisher.jpg"
+    },
+    {
+    "nickname": "Tussi"
+    }
+  ],
+  "Player 1": [
+    {
+      "strategist": "Rocket, Cloak and Dagger, Luna, Mantis"
+    },
+    {
+      "vanguard": "Venom, Thor, The Thing, Peni Parker, Magneto, Groot, Emma Frost, Doctor, Hulk"
+    },
+    {
+      "Image": "rocket.jpg"
+    },
+    {
+    "nickname": "The Coach"
+   }
+  ],
+  "Gelo2Sick": [
+    {
+      "duelist": "Black Panther, Black Widow, Hawkeye, Hela, Mister Fantastic, Moon Knight, Spider-Man, Star-Lord, Winter Soldier"
+    },
+    {
+      "vanguard": "Doctor Strange, Emma Frost, Groot, Magneto, Venom"
+    },
+    {
+      "Image": "winterSoldier.jpg"
+    },
+    {
+    "nickname": "The Golden boy"
+    }
+  ],
+  "Nyme": [
+    {
+      "strategist": "Cloak & Dagger, Invisible Woman, Rocket Raccoon, Luna Snow"
+    },
+    {
+      "vanguard": "Magneto, Peni Parker, Doctor Strange"
+    },
+    {
+      "Image": "penny_parker.jpg"
+    },
+    {
+    "nickname": "Amazon's MVP"
+    }
+  ],
+  "Avalon": [
+    {
+      "strategist": "Invisible Woman, Luna Snow, Rocket Raccoon"
+    },
+    {
+      "duelist": "Squirrel Girl, Scarlet Witch, Namor, Psylocke, Moon Knight"
+    },
+    {
+      "Image": "namor.jpg"
+    },
+    {
+    "nickname": "Crybaby"
+    }
+  ]
+}

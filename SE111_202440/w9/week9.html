@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Week 9 Files</title>
+<style type="text/css">
+	.border{border:1px solid black;}
+</style>
+</head>
+<body>
+
+</body>
+
+<script type="text/javascript">
+	//Use this Array of objects to complete the assignment.
+	var people =[
+		{first:"Jason", last:"Vorhees", credit:"Friday the 13th"},
+		{first:"Freddy", last:"Krueger", credit:"A Nightmare on Elm Street" },
+		{first:"Roger", last:"Rabbit", credit:"Who Framed Roger Rabbit" },
+		{first:"Kevin", last:"McCallister", credit:"Home Alone" },
+		{first:"Godzilla", last:"King of The Monsters", credit:"Godzilla" },
+		{first:"Buzz", last:"Lightyear", credit:"Toy Story" },
+		{first:"Marion", last:"Cobretti", credit:"Cobra" }
+	]
+
+
+	var body = document.querySelector(`body`)
+	console.log(body)   //see the actual HTMl element and its children (contents)
+    console.dir(body)
+
+	for(let i = 0; i < people.length; i++)
+        {
+            //for every object stored to the arry, add a div to the body element to hold object's info(values)
+
+
+            //create the element - this step alone does NOT write it to the page
+            var tempDiv = document.createElement(`div`)
+
+
+            //add an id and class attribute to the new div element
+            //.setAttribute() adds attributes to elements; provide with attribute type & attribute value
+            tempDiv.setAttribute(`id` , people[i].first)
+            tempDiv.setAttribute(`class`, `border`)
+
+
+            //for every property of the object--> for key in object loop
+            for(key in people[i]) //for each key (property) in the current object
+            {
+                //create the element to hold the property value
+                var p = document.createElement(`p`)
+
+
+                //create the text node to add to the paragraph tag
+                var text = document.createTextNode(people[i][key])
+
+
+                //add the the text (append) to the paragraph element
+                p.appendChild(text)
+                
+                //add the paragraph (append) element to the div!
+                tempDiv.appendChild(p)
+
+
+            } 
+
+            //add the tempDiv back to the body element
+            body.appendChild(tempDiv)
+
+            //border instead of red
+        }
+            
+    </script>
+    
+</body>
+</html>

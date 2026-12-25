@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.WebApp", "BookStore.WebApp\BookStore.WebApp.csproj", "{B0D7F8AF-9074-4D28-A40A-B65D6B5D1CC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore", "..\BookStore\BookStore.csproj", "{1F159C72-0698-49E6-94EF-185EDEA3FCE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0D7F8AF-9074-4D28-A40A-B65D6B5D1CC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0D7F8AF-9074-4D28-A40A-B65D6B5D1CC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0D7F8AF-9074-4D28-A40A-B65D6B5D1CC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0D7F8AF-9074-4D28-A40A-B65D6B5D1CC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F159C72-0698-49E6-94EF-185EDEA3FCE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F159C72-0698-49E6-94EF-185EDEA3FCE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F159C72-0698-49E6-94EF-185EDEA3FCE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F159C72-0698-49E6-94EF-185EDEA3FCE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
